@@ -166,9 +166,12 @@ const DATA = {
       "Apporter des USD en espèces + quétzals ; aviser la banque du voyage (Visa/MC OK en ville/hôtels).",
       "Passeport canadien valide 6 mois après le retour ; séjour sans visa jusqu'à 90 jours ; preuve de retour utile.",
       "Imperméable/poncho léger indispensable (averses quotidiennes).",
-      "Retour au Canada : exemption 800 $ (absence 7 j) ; NE PAS rapporter aliments/produits agricoles ni artefacts mayas (interdits sans permis)."
+      "Retour au Canada : exemption 800 $ (absence 7 j) ; NE PAS rapporter aliments/produits agricoles ni artefacts mayas (interdits sans permis).",
+      "Repas : petit-déj + souper INCLUS à l'hôtel. Le midi/snacks PENDANT la conférence = à tes frais → prévois cash/carte + des barres.",
+      "Itinéraire : vols via Panama (Copa). Arrivée tard le 2 (hôtel 21h) → garde brosse à dents/essentiels accessibles. Mer 3 = journée libre (Antigua possible, transport à organiser/payer)."
     ],
     topMissing: [
+      {name:"Déclaration du voyageur (DJRV) — en ligne, gratuit", why:"OBLIGATOIRE pour entrer ET sortir du Guatemala par avion. Remplis l'ENTRÉE aujourd'hui (≤72h avant le vol) + la sortie avant le 8. sat.gob.gt seulement.", priority:"high"},
       {name:"T-shirts / hauts ajustés (5-6)", why:"Tu n'as listé AUCUN haut — impossible de t'habiller 6 jours", priority:"high"},
       {name:"Imperméable ou poncho packable", why:"Saison des pluies : averses quotidiennes", priority:"high"},
       {name:"Chasse-moustiques DEET 20-30%", why:"Risque dengue/Zika accru en saison humide", priority:"high"},
@@ -180,6 +183,7 @@ const DATA = {
   categories: [
     { name:"📄 Documents & argent", items:[
       {name:"Passeport (valide 6 mois après retour)", qty:"1", note:"Validité 6 mois exigée; séjour sans visa ≤90 j", suggested:false},
+      {name:"Déclaration du voyageur (DJRV) — entrée + sortie", qty:"2", note:"OBLIGATOIRE + GRATUIT, en ligne sur sat.gob.gt. Remplir ≤72h avant CHAQUE vol; garde le QR/capture. Fais l'ENTRÉE aujourd'hui. (Faux sites payants = arnaque)", suggested:true},
       {name:"Billets d'avion / preuve de retour", qty:"1", note:"Capture d'écran + papier; preuve de retour parfois demandée", suggested:false},
       {name:"Billet / inscription Ensancha", qty:"1", note:"Papier + numérique", suggested:false},
       {name:"Carte de crédit Visa/Mastercard", qty:"1-2", note:"Aviser la banque avant départ", suggested:false},
@@ -238,8 +242,10 @@ const DATA = {
       {name:"Bouteille Nalgene (VIDE au contrôle)", qty:"1", note:"Vider avant la sécurité; remplir avec agua pura ensuite", suggested:false},
       {name:"Documents + argent (sur soi)", qty:"1", note:"Passeport, cartes, espèces dans le sac à dos", suggested:false},
       {name:"Sac à dos (essentiels avion)", qty:"1", note:"Sert aussi de sac de jour à Antigua", suggested:false},
-      {name:"Coussin de cou", qty:"1", note:"Confort du vol", suggested:true},
-      {name:"Petit parapluie pliable", qty:"1", note:"Averses quotidiennes; alternative au poncho", suggested:true}
+      {name:"Coussin de cou", qty:"1", note:"Confort du vol (longues journées avec escale Panama)", suggested:true},
+      {name:"Petit parapluie pliable", qty:"1", note:"Averses quotidiennes; alternative au poncho", suggested:true},
+      {name:"Snacks / barres", qty:"qq", note:"Repas & snacks du midi PENDANT la conf = à tes frais; journées 8h→22h", suggested:true},
+      {name:"Change + essentiels dans la cabine", qty:"1", note:"Escale Panama serrée (79 min) au retour — au cas où la valise soute est retardée", suggested:true}
     ]},
     { name:"🏊 Piscine & sport", items:[
       {name:"Maillot de bain", qty:"1", note:"Apporte 1 des 2; piscine + jacuzzi de l'hôtel", suggested:false},
